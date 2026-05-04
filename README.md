@@ -5,7 +5,7 @@ Camera-less gaze tracking Python software application and firmware.
 This repository contains multiple software applications required to for the full operation of the project.
 
 
-![Logo](https://github.com/Barnabas35/CameralessHazeTracking/blob/main/resources/hardware.png)
+![Logo](https://github.com/Barnabas35/CameralessGazeTracking/blob/main/resources/hardware.png)
 
 
 ## Overview
